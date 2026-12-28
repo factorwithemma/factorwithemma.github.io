@@ -7,8 +7,11 @@
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#fff;color:#231a1d;font:17px/1.55 "Trebuchet MS",Verdana,sans-serif}
-header{background:#1c7540;color:#fff;padding:44px 20px}
+header{background:#1c7540;color:#fff;padding:32px 20px}
 header div,main{max-width:680px;margin:auto}
+header div{display:flex;flex-wrap:wrap;align-items:center;gap:16px 32px}
+header section{flex:1 1 240px}
+.emma{width:170px;height:auto;flex:none}
 h1{font-size:40px;line-height:1.1;margin:0 0 8px}
 header p{margin:0;font-size:19px}
 main{padding:12px 20px 56px}
@@ -21,8 +24,33 @@ a:focus-visible{outline:3px solid #f4b92f;outline-offset:3px}
 </head>
 <body>
 <header><div>
+<svg class="emma" viewBox="0 -12 160 208" role="img" aria-label="Emma the German Shepherd">
+<ellipse cx="74" cy="190" rx="70" ry="6" fill="#000" fill-opacity=".2"/>
+<path d="M42 166C26 182 12 176 5 160c-6 20 8 34 40 32z" fill="#2b2220"/><path d="M40 184c-14 4-26 0-32-10 2 12 14 19 34 18z" fill="#b97d3e"/>
+<path d="M100 100l7 80q0 9 5 9h18q5 0 3-6-3-6-12-7l-2-72z" fill="#b97d3e"/>
+<path d="M76 58C60 84 34 108 26 146c-5 24 0 44 16 44h54l20-70c4-18 4-34 0-52z" fill="#d79a55"/>
+<path d="M104 74c8 14 8 32 2 48-4-14-6-30-2-48z" fill="#ecc48d"/>
+<path d="M76 58C60 84 34 108 26 146c-2 10-2 20 0 28 6-22 22-36 42-42 18-6 26-26 26-52z" fill="#2b2220"/>
+<path d="M90 112l4 70q0 8 5 8h20q5 0 3-6-3-6-12-7l3-64z" fill="#d79a55"/><path d="M108 183v6M115 184v5" stroke="#8a5a2b" stroke-width="1.800" stroke-linecap="round"/>
+<path d="M30 168c0-24 16-38 32-36 18 2 26 20 18 40l-4 8h10q8 1 8 6 0 4-6 4H44c-9 0-14-10-14-22z" fill="#d79a55"/><path d="M62 132c18 2 26 20 18 40l-5 8" fill="none" stroke="#a86f35" stroke-width="2.500" stroke-linecap="round"/><path d="M82 183v6M88 184v5" stroke="#8a5a2b" stroke-width="1.800" stroke-linecap="round"/>
+<path d="M99 24c0-14 4-23 11-30 6 9 8 20 5 32z" fill="#1c1513"/>
+<path d="M82 34c-4 12-10 24-16 38 12 16 34 20 52 12-2-10 0-18 4-26z" fill="#d79a55"/><path d="M82 34c-4 12-12 26-18 40 8 8 18 10 28 10 2-14 2-30 0-46z" fill="#2b2220"/>
+<g><path d="M118 54c10 4 20 2 29-2-2 14-14 20-26 14z" fill="#5c1518"/><path d="M131 58q8 0 12-4l2 17q0 6-6 6-5 0-6-6z" fill="#f0808a"/><path d="M116 58c4 8 12 12 22 9-6 7-18 7-26-3z" fill="#2b2220"/></g>
+<path d="M83 28c8-10 24-12 33-3 5 7 12 9 30 12 7 2 8 11 2 15-10 6-22 6-32 9-16 5-34-1-36-15-1-7 0-13 3-18z" fill="#d79a55"/>
+<path d="M83 28c8-10 24-12 33-3 3 4 6 6 11 8-14 0-26 2-32 12-4 6-8 10-14 8-2-9-1-18 2-25z" fill="#2b2220"/>
+<path d="M124 32c6 2 13 3 22 5 7 2 8 11 2 15-9 5-20 6-30 8-3-9 0-20 6-28z" fill="#2b2220"/>
+<ellipse cx="149" cy="40" rx="6" ry="4.600" fill="#0d0908"/><path d="M147 38q3-1.500 5 .5" fill="none" stroke="#8d817d" stroke-width="1.400" stroke-linecap="round"/>
+<ellipse cx="112" cy="35" rx="5.200" ry="4.800" fill="#fff"/><circle cx="113.500" cy="35" r="3.700" fill="#3b1f10"/><circle cx="114.800" cy="33.600" r="1.200" fill="#fff"/><path d="M106 28q5-3 9-1" fill="none" stroke="#d79a55" stroke-width="2.600" stroke-linecap="round"/>
+<path d="M81 38C74 20 76 2 82-10c11 8 19 22 20 38z" fill="#2b2220"/><path d="M85 31C81 18 82 6 85-1c7 7 11 16 12 27z" fill="#c98a6b"/>
+<path d="M68 68q24 18 51 9l-1 10q-28 9-54-9z" fill="#f4b92f"/>
+<g id="tag"><circle cx="101" cy="90" r="4" fill="none" stroke="#c88d10" stroke-width="2.500"/>
+<path d="M80 95h42c1-6 11-6 11 1 0 3-2 4-3 5 1 1 3 3 3 6 0 7-10 7-11 1H80c-1 6-11 6-11-1 0-3 2-5 3-6-1-1-3-2-3-5 0-7 10-7 11-1z" fill="#fff" stroke="#c88d10" stroke-width="2" stroke-linejoin="round"/>
+<text x="101" y="106" text-anchor="middle" font-family="Baloo 2,Trebuchet MS,sans-serif" font-weight="800" font-size="14" fill="#231a1d">Emma</text></g>
+</svg>
+<section>
 <h1>Factor with Emma</h1>
 <p>Factoring practice for algebra, on iPhone and iPad</p>
+</section>
 </div></header>
 <main>
 <h2 id="support">Support</h2>
